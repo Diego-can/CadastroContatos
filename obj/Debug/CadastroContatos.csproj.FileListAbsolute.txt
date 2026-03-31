@@ -1,0 +1,11 @@
+C:\Users\Isabella\Desktop\Projetos C#\AueSoftware\Aue.Cadastro\CadastroConatos\obj\Debug\CadastroContatos.csproj.AssemblyReference.cache
+C:\Users\Isabella\Desktop\Projetos C#\AueSoftware\Aue.Cadastro\CadastroConatos\obj\Debug\CadastroConatos.Properties.Resources.resources
+C:\Users\Isabella\Desktop\Projetos C#\AueSoftware\Aue.Cadastro\CadastroConatos\obj\Debug\CadastroContatos.csproj.GenerateResource.cache
+C:\Users\Isabella\Desktop\Projetos C#\AueSoftware\Aue.Cadastro\CadastroConatos\obj\Debug\CadastroContatos.csproj.CoreCompileInputs.cache
+C:\Users\Isabella\Desktop\Projetos C#\AueSoftware\Aue.Cadastro\CadastroConatos\obj\Debug\CadastroContatos.Form1.resources
+C:\Users\Isabella\Desktop\Projetos C#\AueSoftware\Aue.Cadastro\CadastroConatos\bin\Debug\Banco\auebd.mdb
+C:\Users\Isabella\Desktop\Projetos C#\AueSoftware\Aue.Cadastro\CadastroConatos\bin\Debug\CadastroConatos.exe.config
+C:\Users\Isabella\Desktop\Projetos C#\AueSoftware\Aue.Cadastro\CadastroConatos\bin\Debug\CadastroConatos.exe
+C:\Users\Isabella\Desktop\Projetos C#\AueSoftware\Aue.Cadastro\CadastroConatos\bin\Debug\CadastroConatos.pdb
+C:\Users\Isabella\Desktop\Projetos C#\AueSoftware\Aue.Cadastro\CadastroConatos\obj\Debug\CadastroConatos.exe
+C:\Users\Isabella\Desktop\Projetos C#\AueSoftware\Aue.Cadastro\CadastroConatos\obj\Debug\CadastroConatos.pdb
